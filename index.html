@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Elliot Pet</title>
+<style>
+body{margin:0;background:#bfe3ff;font-family:sans-serif;overflow:hidden}
+#elliot{position:absolute;font-size:80px;transition:left 1s,top 1s;cursor:pointer}
+#msg{position:absolute;top:20px;left:20px;background:white;padding:12px;border-radius:16px;font-size:22px}
+button{font-size:20px;padding:10px 16px;border-radius:12px}
+#bar{position:absolute;bottom:20px;left:20px}
+</style></head>
+<body>
+<div id="msg">Hi Ethan! I'm Elliot ⭐</div>
+<div id="elliot">🧢⭐</div>
+<div id="bar">
+<button onclick="feed()">Feed pizza 🍕</button>
+<button onclick="play()">Play</button>
+<button onclick="sleepPet()">Sleep</button>
+<button onclick="throwPet()">Throw around</button>
+</div>
+<script>
+let e=document.getElementById('elliot'),m=document.getElementById('msg');
+function move(){e.style.left=(Math.random()*70+5)+'vw';e.style.top=(Math.random()*55+15)+'vh';}
+setInterval(move,1800);move();
+function feed(){m.textContent='Yum pizza! Thank you bro 🍕';e.textContent='😋⭐';}
+function play(){m.textContent='Wheee! Best friends ⭐';e.textContent='🤩⭐';move();}
+function sleepPet(){m.textContent='Zzz... Good night 🌙';e.textContent='😴⭐';}
+function throwPet(){m.textContent='Wheee dizzy! So spinny bro @';e.textContent='😵⭐';move();}
+e.onclick=function(){m.textContent='Hug! Blue hood gang ⭐';};
+</script>
+</body></html>

@@ -1,0 +1,6 @@
+REM Elliot Pet BadUSB - with permission, your own computer
+DELAY 1000
+GUI r
+DELAY 500
+STRING https://ethanzeroflipper.github.io/Elliot-face/
+ENTER
